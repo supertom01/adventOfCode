@@ -3,7 +3,7 @@ import pkgutil
 
 from day_base import Day
 
-YEAR = 2025
+YEAR = 2026
 
 if __name__ == '__main__':
     # Import all the days in the days package
